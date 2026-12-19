@@ -37,7 +37,7 @@ class PageAccueil extends StatelessWidget {
               Navigator.pushNamed(context, '/page-compteur');
             },
             icon: Icon(Icons.add, color: Colors.white),
-            
+
             tooltip: "Voir la page du compteur",
           ),
         ],
@@ -53,16 +53,21 @@ class PageAccueil extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               const Text("Bienvenue sur la page d'accueil"),
-              SizedBox(height: 200, width: 200),
+              SizedBox(height: 20, width: 20),
               Text(
                 "Ceci est un exemple de page d'accueil pour l'application Flutter.",
+              ),
+              Image.asset(
+                'assets/images/logo-ESMT.jpg',
+                width: 400,
+                height: 400,
               ),
               Container(
                 height: 800,
                 width: 200,
                 decoration: BoxDecoration(
                   border: Border.all(color: Colors.blue, width: 2),
-                  color: Colors.blue[100],
+                  color: const Color.fromARGB(255, 35, 107, 165),
                   borderRadius: BorderRadius.circular(10),
                 ),
               ),
@@ -78,6 +83,12 @@ class PageAccueil extends StatelessWidget {
                   color: const Color.fromARGB(255, 217, 119, 6),
                   borderRadius: BorderRadius.circular(10),
                 ),
+              ),
+              // Ajouter une image locale
+              Image.asset(
+                'assets/images/annonce.jpg',
+                width: 400,
+                height: 800,
               ),
             ],
           ),

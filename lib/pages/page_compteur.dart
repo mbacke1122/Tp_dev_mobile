@@ -32,8 +32,6 @@ class _PageCompteurState extends State<PageCompteur> {
         ),
       ),
       floatingActionButton: FloatingActionButton(
-        child: Icon(Icons.add),
-        // couleur du bouton
         backgroundColor: Colors.blue,
         tooltip: "Incrémenter le compteur",
         onPressed: () {
@@ -43,6 +41,7 @@ class _PageCompteurState extends State<PageCompteur> {
           });
           debugPrint("Compteur : $_compteur");
         },
+        child: Icon(Icons.add),
       ),
     );
   }
